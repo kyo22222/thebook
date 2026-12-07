@@ -1,9 +1,10 @@
 import { Component, Input, Output, EventEmitter, OnChanges} from '@angular/core';
 
 @Component({
-  selector: 'resume',
-  templateUrl: './app.resume.html',
-  styleUrls: ['./hamburgers.css']
+    selector: 'resume',
+    templateUrl: './app.resume.html',
+    styleUrls: ['./hamburgers.css'],
+    standalone: false
 })
 
 export class resume_compo{

@@ -1,9 +1,10 @@
 import { Component, Output, EventEmitter, Input} from '@angular/core';
 
 @Component({
-  selector: 'nav',
-  templateUrl: './app.nav.html',
-  styleUrls: ['./hamburgers.css']
+    selector: 'nav',
+    templateUrl: './app.nav.html',
+    styleUrls: ['./hamburgers.css'],
+    standalone: false
 })
 
 export class nav_compo{

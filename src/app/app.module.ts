@@ -3,7 +3,6 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-import { SwiperModule } from "swiper/angular";
 
 import { nav_compo } from './app.nav';
 import { pageone_compo } from './app.pageone';
@@ -20,8 +19,7 @@ import { experience_compo } from './app.pagetwo';
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule,
-    SwiperModule
+    AppRoutingModule
   ],
   providers: [],
   bootstrap: [AppComponent]
